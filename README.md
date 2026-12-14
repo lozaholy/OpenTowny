@@ -1,80 +1,82 @@
 <p align="center">
-  <img src="assets/brand/opentowny-icon.png" width="132" height="132" alt="OpenTowny pixel-art castle icon">
+  <img src="assets/brand/opentowny-icon.png" width="128" height="128" alt="OpenTowny pixel-art castle icon">
 </p>
 
 <h1 align="center">OpenTowny</h1>
 
 <p align="center">
-  <strong>A new foundation for towns, nations and territory gameplay in Minecraft.</strong>
+  <strong>A modern, open-source town and nation plugin for Minecraft.</strong>
 </p>
 
 <p align="center">
-  An independent, open-source project built around freedom, customization and a different
-  approach to the systems that shape a Minecraft server.
+  OpenTowny brings towns, nations and territorial gameplay together in a flexible platform built for Minecraft communities. Designed with developers and server owners in mind, it offers a convenient foundation that can grow and adapt to the needs of every project.
 </p>
 
 <p align="center">
-  <img alt="Kotlin" src="https://img.shields.io/badge/language-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
-  <img alt="Minecraft" src="https://img.shields.io/badge/platform-Minecraft-3C8527?style=flat-square&logo=minecraft&logoColor=white">
+  <img alt="Written in Kotlin" src="https://img.shields.io/badge/written%20in-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
+  <img alt="For Minecraft" src="https://img.shields.io/badge/platform-Minecraft-3C8527?style=flat-square&logo=minecraft&logoColor=white">
   <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-2b47b5?style=flat-square">
   <img alt="In development" src="https://img.shields.io/badge/status-in%20development-orange?style=flat-square">
 </p>
 
 <p align="center">
-  <em>Independent project — not affiliated with or endorsed by TownyAdvanced.</em>
+  <em>Your server. Your world. Your rules.</em>
 </p>
-
-<br>
 
 <p align="center">
-  <img src="assets/brand/opentowny-banner.png" alt="A pixel-art medieval Minecraft town with a stone castle, village houses and a river" width="100%">
-  <br>
-  <sub>A world built around your own rules.</sub>
+  <img src="assets/brand/opentowny-banner.png" alt="A pixel-art medieval Minecraft town with a castle, village houses and a river" width="100%">
 </p>
+
+<p align="center">
+  <em>Built for communities. Open to possibilities.</em>
+</p>
+
+---
 
 <p align="center">
   <a href="#about">About</a> ·
-  <a href="#the-idea">The idea</a> ·
-  <a href="#why-opentowny">Why OpenTowny</a> ·
+  <a href="#what-makes-opentowny-different">What makes it different</a> ·
+  <a href="#built-for-your-world">Built for your world</a> ·
   <a href="#project-status">Project status</a> ·
   <a href="#license">License</a>
 </p>
 
 ## About
 
-OpenTowny is an open-source Minecraft project focused on towns, nations, territories and the worlds that communities build around them.
+OpenTowny is an independent Minecraft project inspired by the idea of making town and nation gameplay more accessible, flexible and enjoyable to work with.
 
-It is being created as an independent alternative to traditional town-management plugins, with a strong focus on giving server owners and creators the freedom to shape their own gameplay experience.
+Whether you're building a small community server or creating a large world with complex political and territorial systems, OpenTowny aims to give you the tools to shape the experience you envision.
 
-Rather than forcing every server into the same set of rules, OpenTowny aims to make customization a central part of the experience.
+Built from the ground up in Kotlin, the project focuses on clean design, ease of use and an open approach to development.
 
-## The idea
+## What makes OpenTowny different?
 
-Every Minecraft server is different. Some want a familiar town-and-nation experience; others want to build something entirely their own.
+- **Open by nature** — freely available source code, built to be used, explored and improved by the community.
+- **Flexible by design** — adapt the experience to your server instead of adapting your server to the plugin.
+- **Developer-friendly** — a clear and convenient foundation for creating your own extensions.
+- **Made for communities** — a familiar concept with room for new ideas and different ways to play.
 
-OpenTowny is being designed for both. It aims to provide a capable foundation while leaving room for server owners and addon creators to rethink individual gameplay systems, change how they behave, or replace them with their own ideas.
+## Built for your world
 
-**Keep what works. Change what doesn't. Build what is missing.**
+Every server has its own identity. OpenTowny is designed to fit into different environments, from classic town-based survival servers to ambitious projects with their own rules, mechanics and communities.
 
-## Why OpenTowny
-
-- **Freedom to customize** — shape the experience around the needs of your server.
-- **A modular mindset** — use the gameplay you need without being locked into every default choice.
-- **Room for creativity** — make your own take on towns, nations, territories and more.
-- **Open source** — inspect, use and build upon the project under the MIT License.
-- **Made for Minecraft communities** — created with server owners, players and addon developers in mind.
+Start with the experience you know, then make it your own.
 
 ## Project status
 
-OpenTowny is currently in early development. Its public identity and direction are taking shape, while implementation and feature details are still evolving.
+OpenTowny is currently in early development.
 
-There is no production-ready release yet. Features described here communicate the project's goals and philosophy, not a promise that they are already available.
+The project is actively taking shape, and its features and capabilities will be introduced as development progresses. There are no production-ready releases yet.
 
 ## License
 
-OpenTowny is distributed under the [MIT License](LICENSE).
+OpenTowny is released under the **MIT License**, allowing free use, modification and distribution under its terms.
+
+See [LICENSE](LICENSE) for the full license text.
+
+---
 
 <p align="center">
   <strong>OpenTowny</strong><br>
-  <sub>Your server. Your world. Your rules.</sub>
+  <sub>Built for communities. Open to possibilities.</sub>
 </p>
